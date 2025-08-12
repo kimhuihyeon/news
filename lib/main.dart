@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
-      home: const MyHomePage(title: '김희현 테스트'),
+      home: const MyHomePage(title: '김희현 테스트2'),
     );
   }
 }
